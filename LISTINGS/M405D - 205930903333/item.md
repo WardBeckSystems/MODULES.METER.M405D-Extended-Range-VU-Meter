@@ -9,4 +9,4 @@ _Ward Beck Systems M405D Extended Range VU Meter_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/205930903333
 
-![M405D - Extended Range VU Meter - 205930903333 - 01.jpg](<M405D - Extended Range VU Meter - 205930903333 - 01.jpg>)
+![M405D - Extended Range VU Meter - 205930903333 - 01.jpg](<205930903333 - 01.jpg>)
